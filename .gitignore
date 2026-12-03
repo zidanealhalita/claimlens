@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+# model files downloaded at runtime by fastembed / huggingface
+.cache/
+fastembed_cache/

@@ -1,0 +1,200 @@
+{
+  "protocol": "5-fold StratifiedGroupKFold (groups = identical narratives), threshold tuned in an inner CV",
+  "n_rows": 2000,
+  "n_unique_texts": 1372,
+  "n_duplicate_rows": 628,
+  "tasks": {
+    "category": {
+      "macro_f1": 0.9674,
+      "accuracy": 0.9675,
+      "reference_macro_f1": 0.97,
+      "labels": [
+        "Health Hospitalization",
+        "Motor Accident",
+        "Property Damage",
+        "Theft",
+        "Travel Disruption"
+      ],
+      "per_class": [
+        {
+          "label": "Health Hospitalization",
+          "precision": 0.9703,
+          "recall": 0.9679,
+          "f1": 0.9691,
+          "support": 405
+        },
+        {
+          "label": "Motor Accident",
+          "precision": 0.9612,
+          "recall": 0.9612,
+          "f1": 0.9612,
+          "support": 387
+        },
+        {
+          "label": "Property Damage",
+          "precision": 0.9667,
+          "recall": 0.976,
+          "f1": 0.9713,
+          "support": 416
+        },
+        {
+          "label": "Theft",
+          "precision": 0.9592,
+          "recall": 0.9804,
+          "f1": 0.9697,
+          "support": 408
+        },
+        {
+          "label": "Travel Disruption",
+          "precision": 0.9812,
+          "recall": 0.9505,
+          "f1": 0.9656,
+          "support": 384
+        }
+      ],
+      "confusion_matrix": [
+        [
+          392,
+          6,
+          3,
+          4,
+          0
+        ],
+        [
+          4,
+          372,
+          4,
+          4,
+          3
+        ],
+        [
+          1,
+          2,
+          406,
+          5,
+          2
+        ],
+        [
+          2,
+          3,
+          1,
+          400,
+          2
+        ],
+        [
+          5,
+          4,
+          6,
+          4,
+          365
+        ]
+      ],
+      "macro_f1_by_language": {
+        "en": 0.9648,
+        "id": 0.9698
+      }
+    },
+    "priority": {
+      "macro_f1": 0.9305,
+      "accuracy": 0.931,
+      "reference_macro_f1": 0.93,
+      "labels": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "per_class": [
+        {
+          "label": "Low",
+          "precision": 0.951,
+          "recall": 0.9499,
+          "f1": 0.9505,
+          "support": 859
+        },
+        {
+          "label": "Medium",
+          "precision": 0.894,
+          "recall": 0.9186,
+          "f1": 0.9061,
+          "support": 725
+        },
+        {
+          "label": "High",
+          "precision": 0.9572,
+          "recall": 0.9135,
+          "f1": 0.9348,
+          "support": 416
+        }
+      ],
+      "confusion_matrix": [
+        [
+          816,
+          43,
+          0
+        ],
+        [
+          42,
+          666,
+          17
+        ],
+        [
+          0,
+          36,
+          380
+        ]
+      ],
+      "macro_f1_by_language": {
+        "en": 0.9245,
+        "id": 0.9364
+      }
+    },
+    "suspicious": {
+      "macro_f1": 0.8874,
+      "accuracy": 0.954,
+      "reference_macro_f1": 0.89,
+      "labels": [
+        "0",
+        "1"
+      ],
+      "per_class": [
+        {
+          "label": "0",
+          "precision": 0.9734,
+          "recall": 0.9745,
+          "f1": 0.974,
+          "support": 1768
+        },
+        {
+          "label": "1",
+          "precision": 0.8043,
+          "recall": 0.7974,
+          "f1": 0.8009,
+          "support": 232
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1723,
+          45
+        ],
+        [
+          47,
+          185
+        ]
+      ],
+      "macro_f1_by_language": {
+        "en": 0.8847,
+        "id": 0.8899
+      },
+      "fold_thresholds": [
+        0.65,
+        0.55,
+        0.65,
+        0.6,
+        0.65
+      ],
+      "macro_f1_at_0_5": 0.8761
+    }
+  },
+  "sklearn_version": "1.9.1"
+}
